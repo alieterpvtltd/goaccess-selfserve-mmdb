@@ -1,0 +1,54 @@
+# Autotools/build outputs
+/ABOUT-NLS
+/Makefile
+/Makefile.in
+/aclocal.m4
+/autom4te.cache/
+/bin2c
+/compile
+/config.guess
+/config.log
+/config.rpath
+/config.status
+/config.sub
+/configure
+/depcomp
+/goaccess
+/install-sh
+/m4/
+/missing
+
+# Generated config/resources
+/src/.deps/
+/src/win/.deps/
+/src/.dirstamp
+/src/*.o
+/src/config.h
+/src/config.h.in
+/src/stamp-h1
+/src/*css.h
+/src/*js.h
+/src/cities10m.h
+/src/countries110m.h
+/src/tpls.h
+/resources/**/*.tmp
+/resources/*.tmp
+/po/*.gmo
+/po/*.header
+/po/*.sed
+/po/*.sin
+/po/Makefile
+/po/Makefile.in
+/po/Makefile.in.in
+/po/Makevars.template
+/po/POTFILES
+/po/Rules-quot
+/po/stamp-po
+
+# Local runtime inputs
+*.log
+*.mmdb
+
+# Editor/system noise
+*.*.swp
+.vagrant/
