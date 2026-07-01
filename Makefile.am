@@ -281,8 +281,6 @@ if WITH_ASAN
 AM_CFLAGS += -fsanitize=address
 endif
 
-dist_man_MANS = goaccess.1
-
 SUBDIRS = po
 
 ACLOCAL_AMFLAGS = -I m4
